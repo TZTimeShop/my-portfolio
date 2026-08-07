@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo">MyPortfolio</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#contact">Contact</a>
+            <button id="theme-toggle" class="theme-btn">☀️</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Hello, I'm a <span class="highlight">Developer</span></h1>
+        <p>Passionate about Python, Web Development, and Building Cool Projects.</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">View My Work</a>
+            <a href="#" class="btn btn-secondary" id="resumeBtn">Download CV</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>I am a developer who builds dynamic and useful web applications using HTML, CSS, and Python (Django). I love creating new projects and solving coding problems.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <span class="skill-name">HTML / CSS</span>
+                <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <span class="skill-name">Python</span>
+                <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <span class="skill-name">Django Framework</span>
+                <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <span class="skill-name">Git & GitHub</span>
+                <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="python">Python</button>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-category="web">
+                <h3>Watch E-Commerce Store</h3>
+                <p>A custom online store layout built with web technologies to display watches.</p>
+                <a href="https://github.com/TZTimeShop/my-watches" target="_blank" class="project-btn">View Code</a>
+            </div>
+            <div class="project-card" data-category="python">
+                <h3>Image Editor Web Tool</h3>
+                <p>A local web application featuring image manipulation tools using Python and Pillow.</p>
+                <a href="https://github.com" target="_blank" class="project-btn">View Code</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section" style="background: var(--card-bg-alt);">
+        <h2>Certificates</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">My professional learning and certifications:</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Python Programming Specialist</h3>
+                <p>Completed hands-on training and built real-world logic scripts and automation tools.</p>
+            </div>
+            <div class="project-card">
+                <h3>Web Development & Django</h3>
+                <p>Certified in building responsive frontend layouts and backend web applications.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <h2>Client Reviews</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <p style="font-style: italic; color: var(--text-color);">"Great work and completed the project on time. Highly recommended!"</p>
+                <h4 style="margin-top: 15px; color: var(--accent-color);">- Client Review</h4>
+            </div>
+            <div class="project-card">
+                <p style="font-style: italic; color: var(--text-color);">"Clean code and awesome UI design. Excellent understanding of Python and Django."</p>
+                <h4 style="margin-top: 15px; color: var(--accent-color);">- Partner / Colleague</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Links Section -->
+    <section class="section" style="background: var(--card-bg-alt);">
+        <h2>Connect With Me</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">You can check out more of my work here:</p>
+        <div class="skills-grid" style="margin-top: 0;">
+            <a href="https://github.com" target="_blank" class="skill-card" style="text-decoration: none; color: var(--accent-color);">GitHub Profile</a>
+            <a href="#" class="skill-card" style="text-decoration: none; color: var(--accent-color);">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">Feel free to reach out for any project or query.</p>
+        <form class="contact-form" id="contactForm">
+            <input type="text" id="nameInput" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. Built with HTML & CSS.</p>
+    </footer>
+
+    <!-- JavaScript Features -->
+    <script>
+        // Theme Toggle
+        const themeBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        themeBtn.addEventListener('click', () => {
+            if (body.classList.contains('dark-mode')) {
+                body.classList.remove('dark-mode');
+                body.classList.add('light-mode');
+                themeBtn.textContent = '🌙';
+            } else {
+                body.classList.remove('light-mode');
+                body.classList.add('dark-mode');
+                themeBtn.textContent = '☀️';
+            }
+        });
+
+        // Project Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (card.hasAttribute('data-category')) {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Resume Download Alert
+        document.getElementById('resumeBtn').addEventListener('click', (e) => {
+            e.preventDefault();
+            alert("Your CV download has started! (You can link your real PDF file here)");
+        });
+
+        // Contact Form Submission Alert
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('nameInput').value;
+            alert(`Thank you ${name}! Your message has been sent successfully.`);
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
